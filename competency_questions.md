@@ -1,4 +1,4 @@
-# Pheno Image Share - competency questions
+# PhenoImage Share - competency questions
 
 This document is for recording: the basic queries we intended to support; what the results of queries should communicate.
 
@@ -8,12 +8,21 @@ This document is for recording: the basic queries we intended to support; what t
 
 ## User queries
 1. Find images illustrating the expression pattern of gene/transgene X.
- * __Entry point:__ Search for a gene/transgene by name (include synonyms?) - with auto-suggest.
+ * __Entry point:__ Search for a gene/transgene by name (include synonyms?)
+    * Implemented as: generic auto-suggest in the main query box.
  * Then look for images of the expression pattern of that
    gene/transgene.  [Example SOLR query:](http://wwwdev.ebi.ac.uk/mi/phis/images/select?q=expressed_gf_bag:Sesn3)
+    * Implemented as: facet: control -> expression pattern
  * Optionally refine by stage &/or anatomical structure name with results including those grouped by subsumption under selected term.
+    *  Implemented as: 
+       *  Option1: Query builder refinement(?)  Driven by choosing category (stage/anatomy)
+       *  Option2: Generic autocomplete box under facet 
  * Optionally refine by image type (2D, 3D, confocal…).
+    *  Implemented as: Query builder refinement(?)  Driven by choosing category   
+       *  Option1: Query builder refinement(?)  Driven by choosing category.
+       *  Option2: Generic autocomplete box under facet (generic because relevant categories may change with entry term).
  * Optionally refine by magnification level.
+    *  Implemented as: Data not currently available.
  
 2. Find images illustrating the phenotypes due a specific allele X
  * __Entry point:__ Search for a allele by name (include synonyms?) - with auto-suggest
@@ -121,6 +130,5 @@ Look at what from image ontology to map Tracer images to.
 
 Notes on SOLR indexes:
 Expressed features - stored denormalized: as bag on whole image and as individual features associated with each channel.
-
 
 
