@@ -1,5 +1,4 @@
-###March 13th, 2015
-
+**March 13th, 2015**
 
 This release is the result of a short 1-week sprint to fix some bugs and add minor functionality for the open beta release planned at the end of the month.
 
@@ -9,19 +8,24 @@ This release is the result of a short 1-week sprint to fix some bugs and add min
 
 ###REST methods changed
 **/getAutosuggest**
-{|
-    | Cell 1, row 1
-    | Cell 2, row 1
-    |-
-    | Cell 1, row 2
-    | Cell 2, row 2
-    | Cell 3, row 2
-    |}
+
 Parameters added : 6
 
 Deprecate candidate parameters : 3
 
 Backward incompatibilities : 0
 
+###Functionality Changes
 
+* Added typed autosuggest for anatomy
+* Rest of typed autosuggest moved to new method
+* Added filter options for autosuggest i.e. autosuggest terms relevant for expression images alone
+* Default autosuggest should have less to none duplication now
+* Default multi-word search now includes sample type
 
+###Backend Changes
+
+* Solrj indexer for autosuggest core (instead of temp DIH one)
+* Autosuggest schema changed, is now term centric not image document centric
+
+Indexing and query time improved considerably after above mentioned changes. Also autosuggest core will scale much better now.
