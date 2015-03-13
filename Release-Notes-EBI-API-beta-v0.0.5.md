@@ -9,7 +9,14 @@ This release is the result of a short 1-week sprint to fix some bugs and add min
 
 ###REST methods changed
 **/getAutosuggest**
-
+{|
+    | Cell 1, row 1
+    | Cell 2, row 1
+    |-
+    | Cell 1, row 2
+    | Cell 2, row 2
+    | Cell 3, row 2
+    |}
 Parameters added : 6
 
 Deprecate candidate parameters : 3
