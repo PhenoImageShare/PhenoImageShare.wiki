@@ -22,6 +22,7 @@ Backward incompatibilities : 0
 * Added filter options for autosuggest i.e. autosuggest terms relevant for expression images alone
 * Default autosuggest should have less to none duplication now
 * Default multi-word search now includes sample type
+* New facet: imageGeneratedBy
 
 ###Backend Changes
 
