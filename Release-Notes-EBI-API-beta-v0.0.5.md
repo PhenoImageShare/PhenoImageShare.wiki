@@ -32,3 +32,5 @@ Indexing and query time improved considerably after above mentioned changes. Als
 
 ###Schema changes
 None relevant to the UI/IQS.
+
+[Jira](https://www.ebi.ac.uk/panda/jira/issues/?jql=project%20%3D%20PHIS%20AND%20fixVersion%20%3D%200.0.5)
