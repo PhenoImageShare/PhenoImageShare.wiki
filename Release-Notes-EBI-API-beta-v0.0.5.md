@@ -9,9 +9,9 @@ This release is the result of a short 1-week sprint to fix some bugs and add min
 ###REST methods changed
 **/getAutosuggest**
 
-Parameters added : 6
+Parameters added : 6 (green)
 
-Deprecate candidate parameters : 3
+Deprecate candidate parameters : 3 (gray)
 
 Backward incompatibilities : 0
 
@@ -29,3 +29,6 @@ Backward incompatibilities : 0
 * Autosuggest schema changed, is now term centric not image document centric
 
 Indexing and query time improved considerably after above mentioned changes. Also autosuggest core will scale much better now.
+
+###Schema changes
+None relevant to the UI/IQS.
