@@ -1,3 +1,9 @@
 Welcome to the PhenoImageShare wiki!
 
 [Competency questions](competency_questions)
+
+### Release notes:
+
+[beta v0.0.5](https://github.com/PhenoImageShare/PhenoImageShare/wiki/Release-Notes-EBI-API-beta-v0.0.5)
+
+[beta v0.0.7](https://github.com/PhenoImageShare/PhenoImageShare/wiki/Release-Notes-EBI-API-beta-v0.0.7)
