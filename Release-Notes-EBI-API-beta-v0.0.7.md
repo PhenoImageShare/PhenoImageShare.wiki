@@ -9,14 +9,6 @@ None
 
 Backward incompatibilities : 0
 
-### Backend changes
-* Significant changes to the XSD schema, to accommodate EMAGE data.
-* Changes in the import process
-* Changes to building the autosuggest core
-* Using Elk reasoner for ancestors
-* Refactored exception handling for submission API
-
-
 ### Functionality Changes
 * All ontology ancestors are indexed and are applicable to search 
 * Autosuggest works on ids too + ancestors are added to it
@@ -24,6 +16,14 @@ Backward incompatibilities : 0
 * Added mutation type field (populated for WTSI and TRACER)
 * Added facets for image_type, sample_type and host
 * Submission API – fixed typo for deleteAnnotation method
+
+### Backend changes
+* Significant changes to the XSD schema, to accommodate EMAGE data.
+* Changes in the import process
+* Changes to building the autosuggest core
+* Using Elk reasoner for ancestors
+* Refactored exception handling for submission API
+
 
 ### Schema changes
 
