@@ -16,7 +16,7 @@ Backward incompatibilities: none.
 * Indexed gene closest to the mutation point for TRACER (request from UX). [Note] Some of these genes cam with an id but no label
 * Updated to enterprise edition Neo4j
 * Changed /idGenerator to return shorter ids
-* Fixed all reported bugs on the query, autosuggest and submission endpoints
+* Fixed all reported bugs
 
 ## Schema changes
 New fields added (from UX): magnification_level, genome_assembly, background_strain, associated_publication
