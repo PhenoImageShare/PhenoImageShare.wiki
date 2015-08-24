@@ -20,3 +20,6 @@ Backward incompatibilities: none.
 
 ## Schema changes
 New fields added (from UX): magnification_level, genome_assembly, background_strain, associated_publication
+
+[Git branch: beta v0.0.8](https://github.com/PhenoImageShare/PhenoImageShare/tree/beta-v0.0.8/PhIS)
+[Jira tickets sprint 0.0.8](https://www.ebi.ac.uk/panda/jira/issues/?jql=project%20%3D%20PHIS%20AND%20fixVersion%20%3D%200.0.8%20AND%20assignee%20in%20(currentUser()))
