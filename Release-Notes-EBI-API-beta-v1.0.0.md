@@ -2,6 +2,8 @@
 
 http://beta.phenoimageshare.org/data/v1.0.0/rest/
 
+*Release candidate for live 1.0.0.*
+
 Backward incompatibilities: none.
 
 ### Functionality Changes
