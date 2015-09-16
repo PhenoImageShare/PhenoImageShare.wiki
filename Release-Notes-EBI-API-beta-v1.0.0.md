@@ -10,6 +10,7 @@ Backward incompatibilities: none.
 
 Bug fixes.
 Removed methods which have been deprecated for more than 3 releases.
+Simplified representation of developmental stages, now using UBERON.
 
 ### New fields added : 
 
