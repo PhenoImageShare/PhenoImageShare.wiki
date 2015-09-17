@@ -39,7 +39,7 @@ Backward incompatibilities : 0
 
 **Changed fields:**
 
-* **image_generated_by** -  multivalued (sued to be single valued)
+* **image_generated_by** -  multivalued (used to be single valued)
 * **imaging_method_label**, imaging_method_id – multivalued (used to be singlevalued) 
 * **sample_preparation_id**, sample_preparation_label – multivalued (used to be single valued)
 * **age** – to be used instead of  age_since_birth and embryonic_age
