@@ -5,9 +5,9 @@ Released November 27th, 2015
 
 ## REST methods
 
-* **/getRois** - Added parameters userId, userGroup, lastEditBefore, lastEditAfter, createdBefore, createdAfter
+* **/getRois** - Added parameters: userId, userGroup, lastEditBefore, lastEditAfter, createdBefore, createdAfter
 
-* **/getComplexAutosuggest** - Added. Method to get autosuggest options with more info than the basic one. Plain autosuggest is still available at /getAutosuggest with no changes made. 
+* **/getComplexAutosuggest** - New method to get autosuggest options with more info than the basic one. Plain autosuggest is still available at /getAutosuggest with no changes made. 
 
 Backward incompatibilities: The submission API is secured, so the authorization needs to be added to the header.
 
