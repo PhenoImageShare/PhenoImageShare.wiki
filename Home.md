@@ -20,4 +20,4 @@ Welcome to the PhenoImageShare wiki!
 
 [beta v1.0.0](https://github.com/PhenoImageShare/PhenoImageShare/wiki/Release-Notes-EBI-API-beta-v1.0.0)
 
-[beta v1.0.1](https://github.com/PhenoImageShare/PhenoImageShare/wiki/Release-Notes-EBI-API-beta-v1.0.1)
+beta v1.0.1 - See [v1.0.1](https://github.com/PhenoImageShare/PhenoImageShare/wiki/Release-Notes-EBI-API-v1.0.1). From now on only live releases will get release notes, unless a release will exceptionally only lives in beta. 
