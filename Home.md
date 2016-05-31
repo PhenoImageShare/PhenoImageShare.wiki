@@ -10,6 +10,8 @@ Welcome to the PhenoImageShare wiki!
 
 [v1.0.1](https://github.com/PhenoImageShare/PhenoImageShare/wiki/Release-Notes-EBI-API-v1.0.1)
 
+[v1.0.2](https://github.com/PhenoImageShare/PhenoImageShare/wiki/Release-Notes-EBI-API-v1.0.2)
+
 **BETA**
 
 [beta v0.0.5](https://github.com/PhenoImageShare/PhenoImageShare/wiki/Release-Notes-EBI-API-beta-v0.0.5)
