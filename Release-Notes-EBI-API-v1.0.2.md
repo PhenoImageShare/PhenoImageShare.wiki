@@ -8,12 +8,16 @@ Backward incompatibilities: http connections to the submission API are not accep
 * Removed Solr header with information about the query from the API response. 
 * Documentation update & styling for /rest, excluding /submission and /generateIds.
 
+
 ### Functionality Changes
 
 **/getAutosuggest** 
 
 * Apply selected filters. The functionality has been exposed a while ago but there were some bugs. Please use it. Parameters available for all filters/facets currently exposed on the UI
 * Fixed bug (returning allel name as gene, due to wrong response type)
+
+**/getImages**
+* Improved behaviour of multi-word queries
 
 **/getDataReleases**
 * Added date field to the JSON, so we can inform users on the date of the release. EXPORT_DATE for individual DB exports and RELEASE_DATE for the actual release date. Please use them as they will be much more informative to the users. 
