@@ -16,7 +16,7 @@ Backward incompatibilities: http connections to the submission API are not accep
 * Fixed bug (returning allel name as gene, due to wrong response type)
 
 **/getDataReleases**
-* Added date field to the JSON, so we can inform users on the date of the release. Please use it. 
+* Added date field to the JSON, so we can inform users on the date of the release. EXPORT_DATE for individual DB exports and RELEASE_DATE for the actual release date. Please use them as they will be much more informative to the users. 
 
 ### New fields added : 
 
