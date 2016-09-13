@@ -2,7 +2,7 @@ Released June 7th, 2016
 
 http://phenoimageshare.org/data/v1.0.2/rest/
 
-Backward incompatibilities: HTTP connections to the submission API are no londer accepted. HTTPS required. 
+Backward incompatibilities: HTTP connections to the submission API are no longer accepted. HTTPS required. 
 
 ### General Changes
 * Updated libs: apache commons, OWL API, OWL Tools
