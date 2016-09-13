@@ -9,6 +9,15 @@ Backward incompatibilities: None known.
 * Some changes in indexing, added fields to Solr. 
 * Documentation update for new methods.
 * Fixed bug related to multiple multi-word searches. 
+* Indexing default ontologies to use with the annotation tool with each image.
+
+### Solr fields
+
+* anatomy_default_ontologies - default ontology ides to be used when setting up the connection to OLS for term autosuggest in annotation tool.
+* phenotype_default_ontologies - default ontology ides to be used when setting up the connection to OLS for term autosuggest in annotation tool.
+* publication_name
+* publication_url
+* publication_details 
 
 ### Functionality Changes
 
@@ -24,8 +33,9 @@ Backward incompatibilities: None known.
 * downloads detailed information about one image only or results for the search, with links tot he image
 * in TSV format only
 
-** submission API **
+**submission API**
 * a new parameter was added: *publish*. An annotation can now be saved without being made public through the search API. The annotation can be accessed through the ROI API. 
+
 
 [Git branch v1.0.3](https://github.com/PhenoImageShare/PhenoImageShare/tree/v1.0.3/PhIS)
 
