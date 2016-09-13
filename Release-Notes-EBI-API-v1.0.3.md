@@ -8,7 +8,7 @@ Backward incompatibilities: None known.
 * Added new features to the API. 
 * Some changes in indexing, added fields to Solr. 
 * Documentation update for new methods.
-
+* Fixed bug related to multiple multi-word searches. 
 
 ### Functionality Changes
 
