@@ -12,10 +12,6 @@ Backward incompatibilities: None known.
 
 ### Functionality Changes
 
-**/getAutosuggest** 
-
-* no changes.
-
 **/getImages**
 * anatomy field can now accept order/position parameters for multi-term query. It is now possible to query for images of heart or eye, but sort the eye images first. The syntax is described in the API docs, basically the position is specified with **^[position]**
 * **-anatomy** parameter allows the users to exclude certain anatomy parts from the 
